@@ -40,3 +40,7 @@ File `.jar` sẽ nằm trong thư mục `target/`.
 ## 📄 Giấy phép
 
 Dự án này được phát hành dưới bản quyền MIT.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
